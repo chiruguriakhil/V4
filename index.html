@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marriage Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="flowers"></div>
+
+<div id="app">
+
+<section class="page active" id="page1">
+<h1 class="colorful">We are getting Married Through This Application<br>By the Grace of the Lord Jesus Christ 💖</h1>
+<div class="para glow-box">
+This application is created with deep love and faith.<br>
+It represents our journey blessed by God.<br>
+Every word here comes from my heart.<br>
+Our relationship is guided by prayer.<br>
+Love and commitment bind us together.<br>
+Marriage is sacred and holy.<br>
+This app is the beginning of forever.
+</div>
+<button class="glow-btn" onclick="goToPage(2)">Start</button>
+</section>
+
+<section class="page" id="page2">
+<h2 class="colorful">Love • Marriage • God</h2>
+<div id="quoteBox" class="para glow-box"></div>
+<button class="glow-btn" onclick="nextQuote()">Continue</button>
+</section>
+
+<section class="page" id="page3">
+<h2 class="colorful">Will you be my wife?</h2>
+<div class="para glow-box">
+This question comes from my soul.<br>
+I ask with honesty and faith.<br>
+My heart already chose you.<br>
+Love brought us here.<br>
+God guided every step.<br>
+Marriage is my promise.<br>
+Say yes to forever.
+</div>
+<div class="btn-row">
+<button class="glow-btn" onclick="goToPage(4)">Yes - I will be</button>
+<button class="glow-btn danger" onclick="lockPage()">No - I am not interested</button>
+</div>
+</section>
+
+<div id="lockPopup">
+<div class="popup glow-box">
+<p>Enter Password</p>
+<input type="number" id="lockPass">
+<button class="glow-btn" onclick="unlock()">Unlock</button>
+</div>
+</div>
+
+<section class="page" id="page4">
+<h2 class="colorful">Marriage Certificate Details</h2>
+<div class="para glow-box">
+Groom Full Name: Chiruguri Akhil<br>
+Father Name: Chiruguri Ismail<br>
+Mother Name: Chiruguri Guravamma<br>
+Place of Birth: Nallagarlapadu<br>
+Age: 24<br>
+Faith: Christian<br>
+Role: Husband
+</div>
+<input id="brideName" placeholder="Bride Full Name">
+<button class="glow-btn" onclick="saveBride()">Submit</button>
+</section>
+
+<section class="page certificate" id="page5">
+<div class="cross">✝️</div>
+<h2 class="colorful">Holy Marriage Certificate</h2>
+<div class="para glow-box" id="certificateText"></div>
+<button class="glow-btn" onclick="goToPage(6)">Continue</button>
+</section>
+
+<section class="page" id="page6">
+<h2 class="colorful">Happy New Year 2026 🎊</h2>
+<div class="para glow-box">
+This year begins our married life.<br>
+Together we face every challenge.<br>
+Love strengthens us daily.<br>
+Faith protects our home.<br>
+God walks with us always.<br>
+Marriage is our blessing.<br>
+Forever starts now.
+</div>
+<button class="glow-btn" onclick="goToPage(7)">Continue</button>
+</section>
+
+<section class="page" id="page7">
+<h2 class="colorful">My Wife ❤️ Naa Mudhula Pellaaama 💕</h2>
+<div class="para glow-box">
+You are my partner in life.<br>
+My love is endless for you.<br>
+Marriage united our souls.<br>
+God sealed our promise.<br>
+This app is our witness.<br>
+My heart belongs to you.<br>
+Always and forever.
+</div>
+<div class="btn-row">
+<button class="glow-btn" onclick="emojiRain('💋')">Kiss 😘</button>
+<button class="glow-btn" onclick="emojiRain('🫂')">Hug 🫂</button>
+</div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
